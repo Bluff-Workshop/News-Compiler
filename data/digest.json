@@ -1,134 +1,164 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T05:33:31-06:00",
+  "generatedAt": "2026-12-06T05:34:19-06:00",
   "sections": {
     "local": {
-      "headline": "Penal Farm kitchen explosion ruled accidental",
+      "headline": "Sunday storms forecast; marathon and police toy shopping held Saturday",
       "body": [
-        "Investigators determined that Wednesday's kitchen explosion at the Shelby County Penal Farm was an accident, Action News 5 reported. Officials said a cooking kettle malfunctioned while in use and exploded. Sixteen people were reportedly injured, and damage is estimated at about $100,000.",
-        "Heavy rain and breezy south winds are in the forecast for Sunday, according to Action News 5, which issued a First Alert Weather Day. A few storms could become severe, with damaging winds and a brief tornado the main concerns.",
-        "The state comptroller told Memphis Light, Gas and Water it needs to cut costs, raise rates or both, according to an Action News 5 headline."
+        "Action News 5 issued a First Alert Weather Day for Sunday. The station said heavy rain and breezy south winds are expected early in the day, with a few storms that could become severe. Damaging winds and a brief tornado are the main concerns, and storms should exit by mid to late afternoon.",
+        "The St. Jude Memphis Marathon marked its 25th year on Saturday. According to organizers, cited by Action News 5, more than 23,000 people from all 50 states and 97 countries were set to take part in the 5K, 10K, half marathon and full marathon. Race-day closures affected traffic Downtown and in nearby neighborhoods.",
+        "Nearly 200 children shopped for toys with Memphis police officers on Friday at the Target on Colonial Road, Action News 5 reported. The department's 12th annual event is named for the late Officer Alphonso Jenkins, who started the tradition.",
+        "Police said a man was taken to the hospital in critical condition after a shooting Friday evening in the 1300 block of Ethel Street in Orange Mound, FOX13 reported."
       ],
       "sources": [
-        {
-          "title": "Cause of Penal Farm kitchen explosion",
-          "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/04/kitchen-explosion-that-wounded-16-penal-farm-deemed-accidental/"
-        },
         {
           "title": "Sunday storm forecast",
           "outlet": "Action News 5 (WMC)",
           "url": "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/"
         },
         {
-          "title": "Comptroller message to MLGW",
+          "title": "25th St. Jude Memphis Marathon",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/04/state-comptroller-tells-mlgw-it-needs-cut-costs-increase-rates-or-both/"
+          "url": "https://www.actionnews5.com/2026/12/05/thousands-celebrate-25th-running-st-jude-memphis-marathon/"
+        },
+        {
+          "title": "Police holiday shopping event",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/12/05/mpds-annual-shop-with-cop-holiday-giveaway-marks-12th-year/"
+        },
+        {
+          "title": "Orange Mound shooting",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/man-seriously-injured-after-shooting-in-orange-mound-police-say/article_5dec4932-db8e-44cb-bc8d-067cd4a468e9.html"
         }
       ],
-      "updatedAt": "2026-12-05T05:33:31-06:00"
+      "updatedAt": "2026-12-06T05:34:19-06:00"
     },
     "state": {
-      "headline": "Nashville homeless services director resigns after audit",
+      "headline": "Tennessee voucher reports delayed; bomb threat at Clarksville hospital",
       "body": [
-        "April Calvin, director of the Nashville Office of Homeless Services, resigned Friday, days after an audit found problems with purchasing, invoice reviews and recordkeeping, WSMV reported. Auditors found 293 invoices totaling about $3.29 million that were paid without expected purchase orders. The office accepted the audit's recommendations.",
-        "Tennessee is one of three finalists negotiating with the U.S. Department of Energy on a Nuclear Lifecycle Campus agreement, according to Tennessee Lookout. Several Tennessee mayors and the Southern Environmental Law Center sent a letter about the possibility that the state could be used for nuclear waste disposal, the outlet reported."
+        "Two accountability reports on Tennessee's school voucher programs are delayed, according to Chalkbeat, published by the Chattanooga Times Free Press. Chalkbeat reported the state education department is refusing to give an oversight office additional data that the office is required by law to study, and that the two offices disagree on the law.",
+        "Clarksville police said no explosive devices were found after a search of Vanderbilt-Clarksville Hospital and its campus. The anonymous call came in just before 11 p.m. Friday, according to WSMV. Incoming patient transports were diverted to Sango ER as a precaution, and police said the investigation is ongoing.",
+        "WSMV and the Chattanooga Times Free Press both published weather outlooks for Sunday, with WSMV listing damaging winds and isolated tornadoes as possible in Middle Tennessee and the Times Free Press listing damaging wind and flash flooding for the Chattanooga region."
       ],
       "sources": [
         {
-          "title": "Homeless services director resigns",
-          "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/12/04/nashville-homeless-services-director-resigns-after-audit-finds-financial-oversight-problems/"
+          "title": "Voucher accountability reports delayed",
+          "outlet": "Chattanooga Times Free Press",
+          "url": "https://www.timesfreepress.com/news/2026/dec/05/second-tennessee-voucher-accountability-report-delayed-as-state-offices-disagree-on-law/"
         },
         {
-          "title": "Nuclear campus negotiations",
-          "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/04/tennessee-is-one-of-three-states-negotiating-with-us-department-of-energy-on-nuclear-campus-and-waste-agreement/"
+          "title": "Hospital bomb threat, no devices found",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/2026/12/05/no-devices-found-after-bomb-threat-vanderbilt-clarksville-hospital-police-say/"
+        },
+        {
+          "title": "Middle Tennessee Sunday weather outlook",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/2026/12/05/first-alert-weather-day-damaging-winds-isolated-tornadoes-possible-middle-tn-sunday/"
+        },
+        {
+          "title": "Chattanooga region Sunday forecast",
+          "outlet": "Chattanooga Times Free Press",
+          "url": "https://www.timesfreepress.com/news/2026/dec/04/damaging-wind-flash-flooding-forecast-for-chattanooga-region-sunday/"
         }
       ],
-      "updatedAt": "2026-12-05T05:33:31-06:00"
+      "updatedAt": "2026-12-06T05:34:19-06:00"
     },
     "federal": {
-      "headline": "U.S. lost 6,000 jobs in November, report shows",
+      "headline": "Hasan execution set for Saturday at Fort Hood; Waltz named press secretary",
       "body": [
-        "U.S. employers cut 6,000 jobs in November, according to Labor Department data reported Friday by ABC News and PBS NewsHour. The unemployment rate went from 4.1% to 4%, ABC News reported. Revisions removed a combined 78,000 jobs from the September and October totals.",
-        "U.S. District Judge Chris Cooper ruled Friday that the Kennedy Center's board can close its main building for two years of renovations, CBS News and ABC News reported. CBS News reported that a provision barring the board from adding President Donald Trump's name to the building remains in place.",
-        "U.S. District Judge Tanya Chutkan blocked Trump's proposed memorial arch with a preliminary injunction late Thursday, following a similar order last month from another federal judge, according to an AP story carried by PBS NewsHour."
+        "The Army scheduled the firing-squad execution of Nidal Hasan for 1 p.m. Central on Saturday at Fort Hood, Texas, PBS NewsHour and ABC News reported. Hasan was convicted in the shooting that killed 13 people there. ABC News reported the Supreme Court declined Friday to halt the execution and that Hasan filed another appeal Saturday morning. Outcome reports were not available in the sources read.",
+        "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will become White House press secretary in January, CBS News reported. The role has been vacant since mid-October. Waltz said he would keep working at the U.N. until the end of the year.",
+        "President Trump signed an executive order Friday renaming the San Bernardino National Forest in Southern California the John Wayne National Forest, PBS NewsHour and ABC News reported. Orange County voted Tuesday to remove the actor's name from its airport. Mr. Trump had called that decision \"terrible.\"",
+        "Luigi Mangione's lawyers asked a federal judge on Saturday for a sentence of no more than 25 years in the 2024 killing of UnitedHealthcare CEO Brian Thompson, CBS News and ABC News reported. ABC News reported sentencing is set for Dec. 18 in Manhattan."
       ],
       "sources": [
         {
-          "title": "November jobs report",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982"
-        },
-        {
-          "title": "November hiring figures",
+          "title": "Hasan execution scheduled",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak"
+          "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
         },
         {
-          "title": "Kennedy Center closure ruling",
+          "title": "Hasan execution and appeals",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+        },
+        {
+          "title": "Waltz named press secretary",
           "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/"
+          "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
         },
         {
-          "title": "Judge allows Kennedy Center renovation",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/judge-allows-kennedy-center-closure-renovation-proceed/story?id=138669828"
-        },
-        {
-          "title": "Order on proposed memorial arch",
+          "title": "National forest renamed for John Wayne",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project"
+          "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal"
+        },
+        {
+          "title": "Forest renaming order",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997"
         }
       ],
-      "updatedAt": "2026-12-05T05:33:31-06:00"
+      "updatedAt": "2026-12-06T05:34:19-06:00"
     },
     "international": {
-      "headline": "WHO reports rise in suspected meningitis cases in Gaza",
+      "headline": "Doha Forum leaders voice concern over lack of exit path in U.S.-Iran war",
       "body": [
-        "More than 570 suspected meningitis cases have been reported in Gaza since mid-October, four times the number in the same period last year, the World Health Organization said, according to UN News. Three people have died.",
-        "Suspected cholera and acute watery diarrhea cases in Somalia rose more than 60% in three weeks as flooding raised the risk of disease, the World Health Organization said, according to UN News.",
-        "Leaflets calling for free elections and free speech were dropped over Havana on Friday, CBS News reported. Cuban President Miguel Díaz-Canel called it a \"counterrevolutionary provocation.\" It was not immediately clear who organized it."
+        "Regional and international leaders at the Doha Forum in Qatar said Saturday there is no clear exit strategy for the U.S.-Iran war, PBS NewsHour reported. Iran's top diplomat said \"things can go out of control\" at any moment. CBS News reported Iran said it will give \"no exceptions\" on its conditions for reopening the Strait of Hormuz.",
+        "Pakistan's government said Saturday that security forces killed all seven gunmen who attacked a mining camp in Balochistan province, CBS News reported. The government said the attackers killed eight hostages, including three foreign employees and five Pakistani civilians, and that a soldier also died.",
+        "UN Secretary-General António Guterres said Saturday in Qatar that divisions among major powers explain the Security Council's failure so far to choose his successor, UN News reported. His term ends Dec. 31.",
+        "The World Health Organization said Friday that more than 570 suspected meningitis cases have been reported in Gaza since mid-October, four times last year's number for the period, UN News reported. Three people have died."
       ],
       "sources": [
         {
-          "title": "Meningitis cases in Gaza",
+          "title": "Doha Forum and the Iran war",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
+        },
+        {
+          "title": "Iran war live updates",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        },
+        {
+          "title": "Balochistan mining camp attack",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+        },
+        {
+          "title": "Security Council and UN chief selection",
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168937"
+        },
+        {
+          "title": "Gaza meningitis cases",
           "outlet": "UN News",
           "url": "https://news.un.org/en/story/2026/12/1168934"
-        },
-        {
-          "title": "Cholera cases in Somalia",
-          "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168932"
-        },
-        {
-          "title": "Leaflets dropped over Havana",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
         }
       ],
-      "updatedAt": "2026-12-05T05:33:31-06:00"
+      "updatedAt": "2026-12-06T05:34:19-06:00"
     },
     "market": {
       "asOf": "2026-12-04",
       "body": [
-        "Markets were closed Saturday; these are Friday's closes from December 4. The S&P 500 fell 1.47%. The Dow fell 0.77%. The Nasdaq fell 2.37%.",
+        "Markets were closed Sunday; these are Friday's closes from December 4. The S&P 500 fell 1.47%. The Dow fell 0.77%. The Nasdaq fell 2.37%.",
         "The 10-year Treasury yield fell 5 basis points to 5.02%. Oil fell 1.53%. Gold rose 1.3%. The US Dollar Index fell 0.14%."
       ],
-      "updatedAt": "2026-12-05T05:33:31-06:00"
+      "updatedAt": "2026-12-06T05:34:19-06:00"
     }
   },
   "scripture": {
-    "reference": "Psalm 29:11",
-    "theme": "peace"
+    "reference": "Psalm 94:19",
+    "theme": "comfort"
   },
   "notes": [
-    "feed: fetched 2026-12-04T18:21Z, about 17 hours old; later developments may be missing",
-    "local: MLGW item is headline only, single source",
-    "state: nuclear campus item from Tennessee Lookout listing text only; both state stories single source",
-    "federal: arch ruling single source (AP via PBS NewsHour)",
-    "international: Gaza and Somalia items from UN News only; Cuba item from CBS News only",
-    "scripture: peace theme; deaths in international stories"
+    "feed: fetched 2026-12-05T18:24Z, about 17 hours old; later developments may be missing",
+    "federal: Hasan outcome not in sources read",
+    "federal: Wayne order and Mangione items use two outlets each; Waltz item CBS News only (PBS and The Hill headlines agree)",
+    "state: weather item from listing text only; voucher item single source (Chalkbeat via Times Free Press)",
+    "international: Pakistan item CBS News only; Gaza and Guterres items UN News only; Iran terms from CBS live-updates listing",
+    "local: Orange Mound shooting single source; MLGW comptroller item omitted as covered yesterday",
+    "scripture: comfort theme; deaths in federal and international stories"
   ]
 }
