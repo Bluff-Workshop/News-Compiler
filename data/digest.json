@@ -1,164 +1,163 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T05:34:19-06:00",
+  "generatedAt": "2026-12-08T05:33:44-06:00",
   "sections": {
     "local": {
-      "headline": "Sunday storms forecast; marathon and police toy shopping held Saturday",
+      "headline": "Federal court dismisses Memphis school district lawsuit; MLGW rates back up",
       "body": [
-        "Action News 5 issued a First Alert Weather Day for Sunday. The station said heavy rain and breezy south winds are expected early in the day, with a few storms that could become severe. Damaging winds and a brief tornado are the main concerns, and storms should exit by mid to late afternoon.",
-        "The St. Jude Memphis Marathon marked its 25th year on Saturday. According to organizers, cited by Action News 5, more than 23,000 people from all 50 states and 97 countries were set to take part in the 5K, 10K, half marathon and full marathon. Race-day closures affected traffic Downtown and in nearby neighborhoods.",
-        "Nearly 200 children shopped for toys with Memphis police officers on Friday at the Target on Colonial Road, Action News 5 reported. The department's 12th annual event is named for the late Officer Alphonso Jenkins, who started the tradition.",
-        "Police said a man was taken to the hospital in critical condition after a shooting Friday evening in the 1300 block of Ethel Street in Orange Mound, FOX13 reported."
+        "A federal court dismissed a Memphis-Shelby County Schools lawsuit challenging a state oversight board, Action News 5 reported. Chalkbeat reported Dec. 3 that a local judge had extended a separate block on the state takeover of the district.",
+        "Proposed Memphis Light, Gas and Water rate increases are back on the Memphis City Council agenda, according to a Daily Memphian headline.",
+        "The former Memphis International Raceway in Millington is under contract to an unidentified buyer, Action News 5 reported. The auction company has not disclosed the price or closing date. The track has been vacant since 2022.",
+        "Memphis police said one person was shot and killed late Sunday in the 3400 block of Metropolitan Circle, FOX13 reported. Police said no suspect information was available."
       ],
       "sources": [
         {
-          "title": "Sunday storm forecast",
+          "title": "Federal ruling on school district lawsuit",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/"
+          "url": "https://www.actionnews5.com/2026/12/08/federal-court-dismisses-mscs-lawsuit-challenging-oversight-board/"
         },
         {
-          "title": "25th St. Jude Memphis Marathon",
-          "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/05/thousands-celebrate-25th-running-st-jude-memphis-marathon/"
+          "title": "State takeover of Memphis schools on hold",
+          "outlet": "Chalkbeat",
+          "url": "https://www.chalkbeat.org/tennessee/2026/12/03/memphis-schools-state-takeover-remains-blocked/"
         },
         {
-          "title": "Police holiday shopping event",
-          "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/05/mpds-annual-shop-with-cop-holiday-giveaway-marks-12th-year/"
+          "title": "MLGW rates on council agenda",
+          "outlet": "Daily Memphian",
+          "url": "https://dailymemphian.com/section/metrocity-of-memphis/article/69235/mlgw-rate-hikes-return-to-city-council-agenda"
         },
         {
-          "title": "Orange Mound shooting",
+          "title": "Millington racetrack under contract",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/12/07/vacant-millington-racetrack-pending-sale-new-buyer/"
+        },
+        {
+          "title": "Metropolitan Circle shooting",
           "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/man-seriously-injured-after-shooting-in-orange-mound-police-say/article_5dec4932-db8e-44cb-bc8d-067cd4a468e9.html"
+          "url": "https://www.fox13memphis.com/news/male-found-shot-to-death-on-metropolitan-circle-in-memphis/article_a94b789b-ac81-460b-a5f9-dfa925c20750.html"
         }
       ],
-      "updatedAt": "2026-12-06T05:34:19-06:00"
+      "updatedAt": "2026-12-08T05:33:44-06:00"
     },
     "state": {
-      "headline": "Tennessee voucher reports delayed; bomb threat at Clarksville hospital",
+      "headline": "Lawmaker proposes swapping property taxes for a higher sales tax",
       "body": [
-        "Two accountability reports on Tennessee's school voucher programs are delayed, according to Chalkbeat, published by the Chattanooga Times Free Press. Chalkbeat reported the state education department is refusing to give an oversight office additional data that the office is required by law to study, and that the two offices disagree on the law.",
-        "Clarksville police said no explosive devices were found after a search of Vanderbilt-Clarksville Hospital and its campus. The anonymous call came in just before 11 p.m. Friday, according to WSMV. Incoming patient transports were diverted to Sango ER as a precaution, and police said the investigation is ongoing.",
-        "WSMV and the Chattanooga Times Free Press both published weather outlooks for Sunday, with WSMV listing damaging winds and isolated tornadoes as possible in Middle Tennessee and the Times Free Press listing damaging wind and flash flooding for the Chattanooga region."
+        "State lawmakers are set to consider a measure in 2027 that would replace local property taxes with a higher sales tax, Tennessee Lookout reported. The report also said a Republican lawmaker is seeking a cap on local property tax increases of 8% plus inflation over four years.",
+        "Nashville residents at a town hall urged elected leaders to stop a planned Immigration and Customs Enforcement support center, Tennessee Lookout reported. The outlet said federal documents describing a $63 million contract came to light four months ago, and ICE has declined to confirm key details, including a start date.",
+        "Coffee County school leaders are looking for more space at Hickerson Elementary, including a possible portable classroom next school year, WSMV reported. The school has 272 students, up from 181 in 2021-22."
       ],
       "sources": [
         {
-          "title": "Voucher accountability reports delayed",
-          "outlet": "Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/dec/05/second-tennessee-voucher-accountability-report-delayed-as-state-offices-disagree-on-law/"
+          "title": "Property tax and sales tax proposal",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/07/tennessee-gop-lawmaker-would-replace-property-taxes-with-higher-sales-tax/"
         },
         {
-          "title": "Hospital bomb threat, no devices found",
+          "title": "Nashville town hall on ICE center",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/07/at-town-hall-nashville-residents-urge-elected-leaders-to-stop-ice-call-center/"
+        },
+        {
+          "title": "Coffee County school space",
           "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/12/05/no-devices-found-after-bomb-threat-vanderbilt-clarksville-hospital-police-say/"
-        },
-        {
-          "title": "Middle Tennessee Sunday weather outlook",
-          "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/12/05/first-alert-weather-day-damaging-winds-isolated-tornadoes-possible-middle-tn-sunday/"
-        },
-        {
-          "title": "Chattanooga region Sunday forecast",
-          "outlet": "Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/dec/04/damaging-wind-flash-flooding-forecast-for-chattanooga-region-sunday/"
+          "url": "https://www.wsmv.com/2026/12/07/inn-is-full-growth-coffee-county-highlights-need-space-tennessee-school-system/"
         }
       ],
-      "updatedAt": "2026-12-06T05:34:19-06:00"
+      "updatedAt": "2026-12-08T05:33:44-06:00"
     },
     "federal": {
-      "headline": "Hasan execution set for Saturday at Fort Hood; Waltz named press secretary",
+      "headline": "Shutdown deadline is Friday; Trump says troops would be moved if it happens",
       "body": [
-        "The Army scheduled the firing-squad execution of Nidal Hasan for 1 p.m. Central on Saturday at Fort Hood, Texas, PBS NewsHour and ABC News reported. Hasan was convicted in the shooting that killed 13 people there. ABC News reported the Supreme Court declined Friday to halt the execution and that Hasan filed another appeal Saturday morning. Outcome reports were not available in the sources read.",
-        "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will become White House press secretary in January, CBS News reported. The role has been vacant since mid-October. Waltz said he would keep working at the U.N. until the end of the year.",
-        "President Trump signed an executive order Friday renaming the San Bernardino National Forest in Southern California the John Wayne National Forest, PBS NewsHour and ABC News reported. Orange County voted Tuesday to remove the actor's name from its airport. Mr. Trump had called that decision \"terrible.\"",
-        "Luigi Mangione's lawyers asked a federal judge on Saturday for a sentence of no more than 25 years in the 2024 killing of UnitedHealthcare CEO Brian Thompson, CBS News and ABC News reported. ABC News reported sentencing is set for Dec. 18 in Manhattan."
+        "Congress faces a Dec. 11 deadline to avoid a government shutdown. President Donald Trump said Monday that if one happens, U.S. troops would be moved from Europe, Asia, Africa and other places and aid to Ukraine would stop, ABC News reported. The Hill reported that House and Senate Republicans are pursuing different funding bills.",
+        "Key lawmakers announced a compromise bill Monday that would require military and civilian aircraft in crowded airspace to carry systems that help pilots locate nearby planes, with an exception for some high-security missions, PBS NewsHour and The Hill reported. It follows the January 2025 midair collision near Washington that killed 67 people.",
+        "The Supreme Court hears arguments Tuesday on Arizona voting laws, including a proof-of-citizenship requirement for people who register with a state form, CBS News reported."
       ],
       "sources": [
         {
-          "title": "Hasan execution scheduled",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
-        },
-        {
-          "title": "Hasan execution and appeals",
+          "title": "Troop statement and shutdown deadline",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+          "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"
         },
         {
-          "title": "Waltz named press secretary",
+          "title": "Rival Republican funding bills",
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"
+        },
+        {
+          "title": "Aviation safety compromise bill",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/congress-poised-to-vote-on-aviation-safety-reforms-to-prevent-another-d-c-midair-collision"
+        },
+        {
+          "title": "Arizona voting law arguments",
           "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+          "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/"
         },
         {
-          "title": "National forest renamed for John Wayne",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal"
-        },
-        {
-          "title": "Forest renaming order",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997"
+          "title": "Aircraft tracking bill announcement",
+          "outlet": "The Hill",
+          "url": "https://thehill.com/policy/transportation/6263766-congress-announces-aviation-safety-bill/"
         }
       ],
-      "updatedAt": "2026-12-06T05:34:19-06:00"
+      "updatedAt": "2026-12-08T05:33:44-06:00"
     },
     "international": {
-      "headline": "Doha Forum leaders voice concern over lack of exit path in U.S.-Iran war",
+      "headline": "U.S. strikes tankers in Gulf of Oman; UN Assembly backs Palestinian refugee agency",
       "body": [
-        "Regional and international leaders at the Doha Forum in Qatar said Saturday there is no clear exit strategy for the U.S.-Iran war, PBS NewsHour reported. Iran's top diplomat said \"things can go out of control\" at any moment. CBS News reported Iran said it will give \"no exceptions\" on its conditions for reopening the Strait of Hormuz.",
-        "Pakistan's government said Saturday that security forces killed all seven gunmen who attacked a mining camp in Balochistan province, CBS News reported. The government said the attackers killed eight hostages, including three foreign employees and five Pakistani civilians, and that a soldier also died.",
-        "UN Secretary-General António Guterres said Saturday in Qatar that divisions among major powers explain the Security Council's failure so far to choose his successor, UN News reported. His term ends Dec. 31.",
-        "The World Health Organization said Friday that more than 570 suspected meningitis cases have been reported in Gaza since mid-October, four times last year's number for the period, UN News reported. Three people have died."
+        "The U.S. military struck tankers in the Gulf of Oman as part of its blockade of Iran, Bloomberg and Al Jazeera reported Monday.",
+        "The UN General Assembly voted 148 to 11, with 20 abstentions, on Monday for a resolution supporting UNRWA, the agency for Palestinian refugees, and demanding that Israel lift restrictions on it, UN News reported. The United States, Israel and Argentina were among those voting no.",
+        "The Trump administration has barred South African President Cyril Ramaphosa and other officials from next week's Group of 20 summit in Florida, PBS NewsHour reported. The decision follows a diplomatic rift between the two countries.",
+        "Heavy rains caused flooding and more displacement in Gaza over the weekend, the UN humanitarian office said Monday, according to UN News."
       ],
       "sources": [
         {
-          "title": "Doha Forum and the Iran war",
+          "title": "Gulf of Oman tanker strikes",
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure"
+        },
+        {
+          "title": "Tanker attack video report",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman"
+        },
+        {
+          "title": "General Assembly vote on UNRWA",
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168950"
+        },
+        {
+          "title": "South Africa and the G20 summit",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
+          "url": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida"
         },
         {
-          "title": "Iran war live updates",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-        },
-        {
-          "title": "Balochistan mining camp attack",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
-        },
-        {
-          "title": "Security Council and UN chief selection",
+          "title": "Gaza flooding and other updates",
           "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168937"
-        },
-        {
-          "title": "Gaza meningitis cases",
-          "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168934"
+          "url": "https://news.un.org/en/story/2026/12/1168951"
         }
       ],
-      "updatedAt": "2026-12-06T05:34:19-06:00"
+      "updatedAt": "2026-12-08T05:33:44-06:00"
     },
     "market": {
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "body": [
-        "Markets were closed Sunday; these are Friday's closes from December 4. The S&P 500 fell 1.47%. The Dow fell 0.77%. The Nasdaq fell 2.37%.",
-        "The 10-year Treasury yield fell 5 basis points to 5.02%. Oil fell 1.53%. Gold rose 1.3%. The US Dollar Index fell 0.14%."
+        "These are the most recent closes, from Monday, December 7. The S&P 500 fell 1.02%. The Dow fell 0.67%. The Nasdaq fell 1.49%.",
+        "The 10-year Treasury yield fell 2 basis points to 5%. Oil fell 1.88%. Gold rose 0.04%. The US Dollar Index fell 0.25%."
       ],
-      "updatedAt": "2026-12-06T05:34:19-06:00"
+      "updatedAt": "2026-12-08T05:33:44-06:00"
     }
   },
   "scripture": {
-    "reference": "Psalm 94:19",
-    "theme": "comfort"
+    "reference": "Psalm 102:17",
+    "theme": "prayer"
   },
   "notes": [
-    "feed: fetched 2026-12-05T18:24Z, about 17 hours old; later developments may be missing",
-    "federal: Hasan outcome not in sources read",
-    "federal: Wayne order and Mangione items use two outlets each; Waltz item CBS News only (PBS and The Hill headlines agree)",
-    "state: weather item from listing text only; voucher item single source (Chalkbeat via Times Free Press)",
-    "international: Pakistan item CBS News only; Gaza and Guterres items UN News only; Iran terms from CBS live-updates listing",
-    "local: Orange Mound shooting single source; MLGW comptroller item omitted as covered yesterday",
-    "scripture: comfort theme; deaths in federal and international stories"
+    "no digest run found for 2026-12-07",
+    "local: school lawsuit from search headlines only (Action News 5, Chalkbeat); MLGW is Daily Memphian listing only; shooting single source",
+    "state: Tennessee Lookout items from listing text only",
+    "federal: Arizona item from CBS listing text (single source); Hill items from listing text",
+    "international: tanker strikes from search headlines only; UNRWA and Gaza items UN News only; G20 item PBS only",
+    "feed: Axios status error",
+    "scripture: prayer theme; violence in lead international story"
   ]
 }
