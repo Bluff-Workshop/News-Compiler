@@ -1,163 +1,163 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T05:33:44-06:00",
+  "generatedAt": "2026-12-09T05:34:28-06:00",
   "sections": {
     "local": {
-      "headline": "Federal court dismisses Memphis school district lawsuit; MLGW rates back up",
+      "headline": "Cordova apartment fire displaces 19 families; DA gets partial ruling against state",
       "body": [
-        "A federal court dismissed a Memphis-Shelby County Schools lawsuit challenging a state oversight board, Action News 5 reported. Chalkbeat reported Dec. 3 that a local judge had extended a separate block on the state takeover of the district.",
-        "Proposed Memphis Light, Gas and Water rate increases are back on the Memphis City Council agenda, according to a Daily Memphian headline.",
-        "The former Memphis International Raceway in Millington is under contract to an unidentified buyer, Action News 5 reported. The auction company has not disclosed the price or closing date. The track has been vacant since 2022.",
-        "Memphis police said one person was shot and killed late Sunday in the 3400 block of Metropolitan Circle, FOX13 reported. Police said no suspect information was available."
+        "A fire damaged multiple units at the Appling Lakes apartment complex in Cordova early Tuesday, FOX13 Memphis reported. The Shelby County Fire Department said the call came in around 5:02 a.m. and that 19 of the 22 affected units were occupied. No injuries were reported. Action News 5 reported that 19 families were displaced.",
+        "A three-judge panel ruled in favor of Shelby County District Attorney Mulroy in part of his lawsuit against the state over case-reporting requirements tied to the Memphis Safe Task Force, according to Tennessee Lookout.",
+        "Bill Laurie and his wife, Nancy Walton Laurie, who are major financial supporters of University of Memphis basketball, are front-runners to own the NBA's proposed Las Vegas expansion team, according to FOX13 Memphis.",
+        "Action News 5's Mid-South forecast calls for seasonable weather midweek and a chance of showers over the weekend."
       ],
       "sources": [
         {
-          "title": "Federal ruling on school district lawsuit",
-          "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/08/federal-court-dismisses-mscs-lawsuit-challenging-oversight-board/"
-        },
-        {
-          "title": "State takeover of Memphis schools on hold",
-          "outlet": "Chalkbeat",
-          "url": "https://www.chalkbeat.org/tennessee/2026/12/03/memphis-schools-state-takeover-remains-blocked/"
-        },
-        {
-          "title": "MLGW rates on council agenda",
-          "outlet": "Daily Memphian",
-          "url": "https://dailymemphian.com/section/metrocity-of-memphis/article/69235/mlgw-rate-hikes-return-to-city-council-agenda"
-        },
-        {
-          "title": "Millington racetrack under contract",
-          "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/07/vacant-millington-racetrack-pending-sale-new-buyer/"
-        },
-        {
-          "title": "Metropolitan Circle shooting",
+          "title": "Apartment fire in Cordova",
           "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/male-found-shot-to-death-on-metropolitan-circle-in-memphis/article_a94b789b-ac81-460b-a5f9-dfa925c20750.html"
+          "url": "https://www.fox13memphis.com/news/massive-blaze-engulfs-multiple-units-at-cordova-apartments-scfd-says/article_e9788544-aa37-45f7-b3c7-2c6313d22df3.html"
+        },
+        {
+          "title": "Families displaced after Cordova fire",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/12/08/fire-crew-battling-large-cordova-apartment-complex-fire/"
+        },
+        {
+          "title": "District attorney's lawsuit against the state",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/08/memphis-da-earns-split-in-lawsuit-against-tennessee/"
+        },
+        {
+          "title": "Lauries and Las Vegas NBA team",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/memphis-basketball-benefactors-bill-and-nancy-walton-laurie-emerge-as-front-runners-for-las-vegas/article_aa104b45-035e-4331-889f-c2c18df3c137.html"
+        },
+        {
+          "title": "Mid-South forecast",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/12/08/mid-south-forecast-seasonable-mid-week-weekend-shower-chances/"
         }
       ],
-      "updatedAt": "2026-12-08T05:33:44-06:00"
+      "updatedAt": "2026-12-09T05:34:28-06:00"
     },
     "state": {
-      "headline": "Lawmaker proposes swapping property taxes for a higher sales tax",
+      "headline": "Tennessee Supreme Court orders citizenship proof for attorney licenses",
       "body": [
-        "State lawmakers are set to consider a measure in 2027 that would replace local property taxes with a higher sales tax, Tennessee Lookout reported. The report also said a Republican lawmaker is seeking a cap on local property tax increases of 8% plus inflation over four years.",
-        "Nashville residents at a town hall urged elected leaders to stop a planned Immigration and Customs Enforcement support center, Tennessee Lookout reported. The outlet said federal documents describing a $63 million contract came to light four months ago, and ICE has declined to confirm key details, including a start date.",
-        "Coffee County school leaders are looking for more space at Hickerson Elementary, including a possible portable classroom next school year, WSMV reported. The school has 272 students, up from 181 in 2021-22."
+        "The Tennessee Supreme Court on Friday ordered all attorneys practicing in the state to provide proof of U.S. citizenship or \"qualified alien status\" to obtain or renew their law licenses, Tennessee Lookout reported. The order cites compliance with federal law. The outlet said a form sent to attorneys this week cites a new state law that took effect July 1.",
+        "Ford Motor Company will save about $1 million at its planned BlueOval City campus after objecting to a plan by the Megasite Authority of West Tennessee to raise its utility rates retroactively, Tennessee Lookout reported. The outlet said the authority will have about 10% less cash in its reserve next year.",
+        "The Tennessee Supreme Court heard arguments Tuesday in Jackson on how much of an execution media witnesses may see, WSMV reported. A trial court granted an injunction allowing witnesses to see additional procedures before and after the drugs are given. The state asked the Supreme Court to reverse that ruling.",
+        "Republican Rep. Gino Bulso filed House Bill 32, which would ban Pride flags from state-owned or state-maintained property and bar the state from recognizing June or any other period as Pride Month, WSMV reported."
       ],
       "sources": [
         {
-          "title": "Property tax and sales tax proposal",
+          "title": "Citizenship proof for attorney licenses",
           "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/07/tennessee-gop-lawmaker-would-replace-property-taxes-with-higher-sales-tax/"
+          "url": "https://tennesseelookout.com/2026/12/08/tennessee-implements-citizenship-checks-for-lawyers-others-with-state-issued-professional-licenses/"
         },
         {
-          "title": "Nashville town hall on ICE center",
+          "title": "Ford and the West Tennessee Megasite",
           "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/07/at-town-hall-nashville-residents-urge-elected-leaders-to-stop-ice-call-center/"
+          "url": "https://tennesseelookout.com/2026/12/08/after-ford-complaint-megasite-authority-backs-down-saving-company-1-million-in-utility-costs/"
         },
         {
-          "title": "Coffee County school space",
+          "title": "Supreme Court arguments on execution witnesses",
           "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/12/07/inn-is-full-growth-coffee-county-highlights-need-space-tennessee-school-system/"
+          "url": "https://www.wsmv.com/2026/12/08/tennessee-supreme-court-hears-arguments-how-much-an-execution-media-witnesses-are-entitled-see/"
+        },
+        {
+          "title": "House Bill 32 on Pride flags",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/2026/12/08/lawmaker-proposing-ban-pride-flags-remove-pride-month-recognition-tennessee-heres-what-know/"
         }
       ],
-      "updatedAt": "2026-12-08T05:33:44-06:00"
+      "updatedAt": "2026-12-09T05:34:28-06:00"
     },
     "federal": {
-      "headline": "Shutdown deadline is Friday; Trump says troops would be moved if it happens",
+      "headline": "House unveils short-term funding bill ahead of Friday shutdown deadline",
       "body": [
-        "Congress faces a Dec. 11 deadline to avoid a government shutdown. President Donald Trump said Monday that if one happens, U.S. troops would be moved from Europe, Asia, Africa and other places and aid to Ukraine would stop, ABC News reported. The Hill reported that House and Senate Republicans are pursuing different funding bills.",
-        "Key lawmakers announced a compromise bill Monday that would require military and civilian aircraft in crowded airspace to carry systems that help pilots locate nearby planes, with an exception for some high-security missions, PBS NewsHour and The Hill reported. It follows the January 2025 midair collision near Washington that killed 67 people.",
-        "The Supreme Court hears arguments Tuesday on Arizona voting laws, including a proof-of-citizenship requirement for people who register with a state form, CBS News reported."
+        "House leaders on Tuesday unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, CBS News reported. Government funding is set to expire at 12 a.m. Dec. 12. CBS News said the Senate is working on a broader deal.",
+        "White House communications director Steven Cheung announced Tuesday that he will leave at the beginning of 2027 for the private sector, CBS News reported. CBS News also reported that Mike Waltz, the U.S. ambassador to the United Nations, is set to become press secretary.",
+        "The Supreme Court heard arguments Tuesday on Arizona laws that require proof of citizenship to register to vote and that cover voter-roll purges of noncitizens, PBS NewsHour and The Hill reported.",
+        "The court is scheduled to hear arguments Wednesday at 10 a.m. Eastern on the Trump administration's policy of sending deportees to third countries, PBS NewsHour reported."
       ],
       "sources": [
         {
-          "title": "Troop statement and shutdown deadline",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"
-        },
-        {
-          "title": "Rival Republican funding bills",
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"
-        },
-        {
-          "title": "Aviation safety compromise bill",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/congress-poised-to-vote-on-aviation-safety-reforms-to-prevent-another-d-c-midair-collision"
-        },
-        {
-          "title": "Arizona voting law arguments",
+          "title": "House bill to avoid a shutdown",
           "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/"
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
         },
         {
-          "title": "Aircraft tracking bill announcement",
+          "title": "Cheung to leave White House",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/"
+        },
+        {
+          "title": "Supreme Court and Arizona voting laws",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges"
+        },
+        {
+          "title": "Supreme Court weighs Arizona laws",
           "outlet": "The Hill",
-          "url": "https://thehill.com/policy/transportation/6263766-congress-announces-aviation-safety-bill/"
+          "url": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/"
+        },
+        {
+          "title": "Supreme Court and third-country deportations",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump"
         }
       ],
-      "updatedAt": "2026-12-08T05:33:44-06:00"
+      "updatedAt": "2026-12-09T05:34:28-06:00"
     },
     "international": {
-      "headline": "U.S. strikes tankers in Gulf of Oman; UN Assembly backs Palestinian refugee agency",
+      "headline": "UN water conference opens in Abu Dhabi; Eisenkot says he formed Israeli government",
       "body": [
-        "The U.S. military struck tankers in the Gulf of Oman as part of its blockade of Iran, Bloomberg and Al Jazeera reported Monday.",
-        "The UN General Assembly voted 148 to 11, with 20 abstentions, on Monday for a resolution supporting UNRWA, the agency for Palestinian refugees, and demanding that Israel lift restrictions on it, UN News reported. The United States, Israel and Argentina were among those voting no.",
-        "The Trump administration has barred South African President Cyril Ramaphosa and other officials from next week's Group of 20 summit in Florida, PBS NewsHour reported. The decision follows a diplomatic rift between the two countries.",
-        "Heavy rains caused flooding and more displacement in Gaza over the weekend, the UN humanitarian office said Monday, according to UN News."
+        "The UN Water Conference opened Tuesday in Abu Dhabi, UN News reported. Secretary-General Guterres told the opening that water is the foundation of life and that every person should have access to it. UN News said the three-day meeting, co-hosted by the United Arab Emirates and Senegal, is meant to speed progress on safe water and sanitation for all by 2030.",
+        "Israeli Prime Minister Benjamin Netanyahu on Tuesday called on supporters to protest Wednesday night outside the Knesset against a new coalition set up by political opponent Gadi Eisenkot, The Hill reported. Times of Israel reported that Eisenkot told Herzog he had formed a government.",
+        "PBS NewsHour reported that a Kenyan court nullified a $2.5 billion health agreement with the Trump administration."
       ],
       "sources": [
         {
-          "title": "Gulf of Oman tanker strikes",
-          "outlet": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure"
-        },
-        {
-          "title": "Tanker attack video report",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman"
-        },
-        {
-          "title": "General Assembly vote on UNRWA",
+          "title": "UN Water Conference opens in Abu Dhabi",
           "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168950"
+          "url": "https://news.un.org/en/story/2026/12/1168952"
         },
         {
-          "title": "South Africa and the G20 summit",
+          "title": "Netanyahu calls for protest outside Knesset",
+          "outlet": "The Hill",
+          "url": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/"
+        },
+        {
+          "title": "Eisenkot tells Herzog he formed a government",
+          "outlet": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+        },
+        {
+          "title": "Kenyan court ruling on health agreement",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida"
-        },
-        {
-          "title": "Gaza flooding and other updates",
-          "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168951"
+          "url": "https://www.pbs.org/newshour/health/kenyan-court-nullifies-2-5b-america-first-health-deal-with-trump-administration"
         }
       ],
-      "updatedAt": "2026-12-08T05:33:44-06:00"
+      "updatedAt": "2026-12-09T05:34:28-06:00"
     },
     "market": {
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "body": [
-        "These are the most recent closes, from Monday, December 7. The S&P 500 fell 1.02%. The Dow fell 0.67%. The Nasdaq fell 1.49%.",
-        "The 10-year Treasury yield fell 2 basis points to 5%. Oil fell 1.88%. Gold rose 0.04%. The US Dollar Index fell 0.25%."
+        "These are the most recent closes, from Tuesday, December 8. The S&P 500 rose 0.48%. The Dow rose 0.63%. The Nasdaq rose 0.84%.",
+        "The 10-year Treasury yield was little changed at 5%. Oil rose 0.86%. Gold rose 0.32%. The US Dollar Index rose 0.1%."
       ],
-      "updatedAt": "2026-12-08T05:33:44-06:00"
+      "updatedAt": "2026-12-09T05:34:28-06:00"
     }
   },
   "scripture": {
-    "reference": "Psalm 102:17",
-    "theme": "prayer"
+    "reference": "Proverbs 3:5-6",
+    "theme": "trust"
   },
   "notes": [
-    "no digest run found for 2026-12-07",
-    "local: school lawsuit from search headlines only (Action News 5, Chalkbeat); MLGW is Daily Memphian listing only; shooting single source",
-    "state: Tennessee Lookout items from listing text only",
-    "federal: Arizona item from CBS listing text (single source); Hill items from listing text",
-    "international: tanker strikes from search headlines only; UNRWA and Gaza items UN News only; G20 item PBS only",
-    "feed: Axios status error",
-    "scripture: prayer theme; violence in lead international story"
+    "local: DA ruling, Action News 5 displaced count and forecast from listing text only; Laurie item single source (FOX13)",
+    "state: WSMV execution and House Bill 32 items single source each",
+    "federal: shutdown bill and Cheung single source (CBS); Supreme Court items from listing text; third-country item PBS only",
+    "international: UN Water Conference UN News only; Eisenkot item from The Hill listing text and Times of Israel search result title; Kenya item PBS listing only",
+    "feed: Axios status error; feed about 14 hours old",
+    "scripture: trust theme; political day with a Middle East item"
   ]
 }
