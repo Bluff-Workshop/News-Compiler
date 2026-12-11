@@ -1,174 +1,170 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T05:34:01-06:00",
+  "generatedAt": "2026-12-11T05:33:49-06:00",
   "sections": {
     "local": {
-      "headline": "Memphis City Council votes to raise MLGW water and gas rates",
+      "headline": "One dead after shooting near a Southeast Memphis elementary school",
       "body": [
-        "The Memphis City Council voted Tuesday evening to raise MLGW water and gas rates, FOX13 Memphis reported. Daily Memphian's listing said a narrow council majority approved the higher prices.",
-        "Ching's Hot Wings is temporarily closed after a car crashed into the restaurant Wednesday morning, FOX13 Memphis reported. The business said it is working on repairs and did not give a reopening date.",
-        "A Public Safety Institute recommended keeping the Tennessee Highway Patrol in Memphis and expanding its efforts, according to an Action News 5 headline.",
-        "The City of Memphis has a new director of Housing and Community Development, Daily Memphian reported."
+        "A shooting near an elementary school in Southeast Memphis left one person dead and two in critical condition, according to an Action News 5 headline citing Memphis police.",
+        "Three members of a Memphis-based gang have been sentenced in federal court on charges that include racketeering conspiracy, robbery and drug crimes, FOX13 Memphis reported, citing the Justice Department.",
+        "Joshua Gunn, the new president of the Greater Memphis Chamber, spoke at the Chamber's annual Chairman's luncheon, Action News 5 reported. He said his goals include building up the whole Memphis community, not only businesses.",
+        "Concerts are returning to Mud Island Amphitheater after about a decade without them, according to a FOX13 Memphis headline."
       ],
       "sources": [
         {
-          "title": "Council passes water and gas rate increase",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/memphis-city-council-votes-to-pass-mlgw-water-and-gas-rate-increase/article_0ccaa0b0-3a4b-4a93-b05b-33366ed1cfbf.html"
-        },
-        {
-          "title": "Council vote on water and gas prices",
-          "outlet": "Daily Memphian",
-          "url": "https://dailymemphian.com/section/metrocity-of-memphis/article/69314/city-council-approves-gas-and-water-rate-hikes"
-        },
-        {
-          "title": "Ching's Hot Wings temporarily closed",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/chings-hot-wings-temporarily-closed-working-toward-reopening-after-incident/article_cb8b206b-f343-4655-a91d-e84969063e9a.html"
-        },
-        {
-          "title": "Recommendation on Highway Patrol in Memphis",
+          "title": "Shooting near Southeast Memphis school",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/09/public-safety-institute-recommends-keeping-thp-memphis-upscaling-efforts/"
+          "url": "https://www.actionnews5.com/2026/12/10/mpd-1-dead-2-critical-after-shooting-near-southeast-memphis-elementary-school/"
         },
         {
-          "title": "New city housing director",
-          "outlet": "Daily Memphian",
-          "url": "https://dailymemphian.com/section/metrocity-of-memphis/article/69321/rasheedah-jones-new-city-housing-director"
+          "title": "Federal sentences in racketeering case",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/three-memphis-gang-members-sentenced-in-rico-case-doj-says/article_65704b2d-fa90-4282-97af-77063725acef.html"
+        },
+        {
+          "title": "New Chamber president lays out goals",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/12/11/new-greater-memphis-chamber-president-discusses-priorities-industries/"
+        },
+        {
+          "title": "Concerts returning to Mud Island",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/mud-island-amphitheater-comeback-concerts-returning-after-decade-of-silence/article_10482476-38e6-4480-be44-d4a143c54d5f.html"
         }
       ],
-      "updatedAt": "2026-12-10T05:34:01-06:00"
+      "updatedAt": "2026-12-11T05:33:49-06:00"
     },
     "state": {
-      "headline": "Nurse killed by inmate at Tennessee prison; Blackburn calls for review",
+      "headline": "Investigators look into killing of a nurse at a Tennessee prison",
       "body": [
-        "A nurse was killed by an inmate at South Central Correctional Facility, a prison run by CoreCivic, Nashville Banner reported. WVLT reported that Governor-elect Marsha Blackburn called for a review.",
-        "State Sen. Heidi Campbell, a Nashville Democrat, plans to file a bill giving state lawmakers and local leaders the final decision on nuclear waste sites, Tennessee Lookout reported. The state is negotiating with the U.S. Department of Energy on a proposed nuclear campus.",
-        "Lawyers for the state argued Tuesday in a Nashville court for resuming a policy that denies driver's licenses to immigrants with federal work permits, Tennessee Lookout reported. A Davidson County chancellor temporarily blocked the policy in October.",
-        "The University of Tennessee at Chattanooga said Wednesday it received a $19.5 million state grant for quantum research with EPB, according to the Chattanooga Times Free Press."
+        "The Tennessee Bureau of Investigation and the Department of Correction are investigating the killing of a nurse by an inmate Wednesday at South Central Correctional Facility in Clifton, CBS News reported. CoreCivic, which operates the prison, said the nurse died after being assaulted.",
+        "A federal ban on intoxicating hemp products is set to take effect Friday unless Congress acts, Tennessee Lookout reported. A WSMV headline said Tennessee businesses plan to keep selling THC products after the ban.",
+        "The 6th Circuit Court of Appeals set aside its earlier decision blocking part of a Tennessee law that makes it a crime to help minors get abortions out of state, Tennessee Lookout reported. The full court plans to rehear the case.",
+        "State Sen. Page Walley, a Bolivar Republican, said he is sponsoring a bill that would let some counties reject annexations of land that does not border the annexing town, according to Tennessee Lookout."
       ],
       "sources": [
         {
-          "title": "Nurse killed at South Central prison",
-          "outlet": "Nashville Banner",
-          "url": "https://nashvillebanner.com/2026/12/09/nurse-killed-south-central-prison-corecivic/"
+          "title": "Nurse killed at Clifton prison",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
         },
         {
-          "title": "Blackburn calls for review",
-          "outlet": "WVLT",
-          "url": "https://www.wvlt.tv/2026/12/09/governor-elect-marsha-blackburn-calls-review-after-nurse-killed-tennessee-prison/"
-        },
-        {
-          "title": "Bill planned on nuclear waste sites",
+          "title": "Federal hemp ban set for Friday",
           "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/09/tennessee-lawmaker-wants-legislature-locals-to-have-final-say-on-nuclear-campus/"
+          "url": "https://tennesseelookout.com/2026/12/09/repub/what-to-know-about-a-looming-federal-ban-on-hemp-products/"
         },
         {
-          "title": "Driver's license policy back in court",
+          "title": "Tennessee sellers and the hemp ban",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/video/2026/12/11/tn-businesses-plan-keep-selling-intoxicating-thc-products-after-federal-hemp-ban/"
+        },
+        {
+          "title": "Appeals court order on abortion-related law",
           "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/09/fight-over-tennessee-denying-drivers-licenses-to-immigrants-lands-back-in-court/"
+          "url": "https://tennesseelookout.com/2026/12/10/appeals-court-vacates-decision-to-halt-tn-law-making-it-a-crime-to-aid-minors-seeking-abortions/"
         },
         {
-          "title": "State grant for quantum research at UTC",
-          "outlet": "Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/dec/09/utc-awarded-19-5m-state-grant-for-quantum-research-with-epb-forefront/"
+          "title": "Bill on county say over annexations",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/10/west-tennessee-senator-proposes-bill-to-give-some-counties-power-to-reject-spot-annexations/"
         }
       ],
-      "updatedAt": "2026-12-10T05:34:01-06:00"
+      "updatedAt": "2026-12-11T05:33:49-06:00"
     },
     "federal": {
-      "headline": "House passes stopgap funding bill; Fed raises interest rates a quarter point",
+      "headline": "Congress faces Friday shutdown deadline; annual inflation at 3.7%",
       "body": [
-        "The House voted 344-74 on Wednesday to fund the government through March 19, CBS News reported. The Senate voted 45-50 against advancing a separate vehicle for a broader funding package, The Hill reported. The deadline to avoid a shutdown is Friday.",
-        "The Federal Reserve on Wednesday raised its benchmark interest rate by a quarter point, to a range of 4% to 4.25%, CBS News reported. The outlet said the move came despite White House pressure to lower borrowing costs.",
-        "The House on Wednesday passed a bill, 296-126, that bars members of Congress and officials in the executive and judicial branches from buying stocks while letting them keep current holdings, The Hill reported.",
-        "The Supreme Court heard arguments on the Trump administration's policy of deporting migrants to countries where they have never lived, PBS NewsHour reported."
+        "Congress has until Friday to pass a funding bill and avoid a government shutdown, PBS NewsHour reported. An NPR headline Friday said the Senate will vote on a funding bill.",
+        "Consumer prices in November were up 3.7% from a year earlier, down from about 4% in October, the Labor Department said, according to PBS NewsHour. Gas prices fell 8.6% for the month.",
+        "Unemployment websites in more than a dozen states had outages Thursday, and authorities suspect an AI-powered cyberattack, CBS News reported.",
+        "The House voted 213-208 on Thursday to pass a war powers resolution to limit President Donald Trump's military actions against Iran, The Hill reported. It was the fourth time the House passed such a measure."
       ],
       "sources": [
         {
-          "title": "House passes short-term funding bill",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
-        },
-        {
-          "title": "Senate vote on funding vehicle",
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
-        },
-        {
-          "title": "Fed raises its benchmark rate",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
-        },
-        {
-          "title": "House passes stock trading ban",
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/"
-        },
-        {
-          "title": "Supreme Court and third-country deportations",
+          "title": "Funding deadline in Congress",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations"
+          "url": "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms"
+        },
+        {
+          "title": "Senate vote on funding bill",
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "title": "November consumer price report",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
+        },
+        {
+          "title": "Outages at state unemployment sites",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/video/unemployment-sites-face-outages-in-more-than-a-dozen-states-in-feared-ai-cyberattack/"
+        },
+        {
+          "title": "House vote on Iran war powers",
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
         }
       ],
-      "updatedAt": "2026-12-10T05:34:01-06:00"
+      "updatedAt": "2026-12-11T05:33:49-06:00"
     },
     "international": {
-      "headline": "Houthi strike hits Riyadh tower; Israel's parliament set to vote on new government",
+      "headline": "Eisenkot becomes Israel's prime minister, replacing Netanyahu",
       "body": [
-        "Iran-backed Houthi rebels struck a skyscraper in central Riyadh, injuring more than a dozen people in the Saudi capital, PBS NewsHour reported.",
-        "Israel's parliament is scheduled to hold a confidence vote Thursday on a new government led by Gadi Eisenkot, according to Arab News and ClickOnDetroit.",
-        "The head of the World Health Organization asked for a six-month humanitarian truce in the Democratic Republic of Congo so health teams can contain Ebola, UN News reported. It cited 12,700 confirmed cases and 6,300 deaths since May.",
-        "A UN human rights office report released Wednesday found civilian harm in Ukraine at its highest level since early 2022, according to UN News."
+        "Gadi Eisenkot is Israel's new prime minister after the Knesset voted 58-50 on Thursday to approve his government, replacing Benjamin Netanyahu, ABC News reported. PBS NewsHour said weeks of coalition talks followed an October election with no clear winner.",
+        "Ukrainian President Volodymyr Zelenskyy said Thursday that Russia is building up forces in Kaliningrad, between Poland and Lithuania, and preparing more operations to destabilize Europe, PBS NewsHour reported. The outlet said the statements could not be independently verified.",
+        "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year's lean season, three UN agencies said, according to UN News."
       ],
       "sources": [
         {
-          "title": "Houthi strike in Riyadh",
+          "title": "Knesset approves new government",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+        },
+        {
+          "title": "Change of leadership in Israel",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark"
+          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
         },
         {
-          "title": "Knesset confidence vote set for Thursday",
-          "outlet": "Arab News",
-          "url": "https://www.arabnews.com/world/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday-israeli-media-report-3015907"
+          "title": "Zelenskyy on Russian forces in Kaliningrad",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania"
         },
         {
-          "title": "Israeli parliament to vote on coalition",
-          "outlet": "ClickOnDetroit",
-          "url": "https://www.clickondetroit.com/news/world/2026/12/10/israeli-parliament-set-to-vote-on-eisenkot-coalition-government-and-other-mideast-news/"
-        },
-        {
-          "title": "WHO asks for truce in Congo",
+          "title": "Hunger projections for South Sudan",
           "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168970"
-        },
-        {
-          "title": "Report on civilian harm in Ukraine",
-          "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168969"
+          "url": "https://news.un.org/en/story/2026/12/1168980"
         }
       ],
-      "updatedAt": "2026-12-10T05:34:01-06:00"
+      "updatedAt": "2026-12-11T05:33:49-06:00"
     },
     "market": {
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "body": [
-        "These are the most recent closes, from Wednesday, December 9. The S&P 500 rose 0.01%. The Dow fell 0.01%. The Nasdaq rose 0.16%.",
-        "The 10-year Treasury yield fell 7 basis points to 4.94%. Oil fell 0.34%. Gold rose 0.12%. The US Dollar Index fell 0.09%."
+        "These are the most recent closes, from Thursday, December 10. The S&P 500 fell 2.91%. The Dow fell 3.13%. The Nasdaq fell 3.03%. Investors weighed new inflation data and the outlook for interest rates, according to CBS News.",
+        "The 10-year Treasury yield fell 1 basis point to 4.93%. Oil fell 0.12%. Gold fell 1.47%. The US Dollar Index rose 0.97%."
       ],
-      "updatedAt": "2026-12-10T05:34:01-06:00"
+      "sources": [
+        {
+          "title": "Thursday's stock market report",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+        }
+      ],
+      "updatedAt": "2026-12-11T05:33:49-06:00"
     }
   },
   "scripture": {
-    "reference": "John 14:27",
-    "theme": "comfort"
+    "reference": "Psalm 130:1-2",
+    "theme": "prayer"
   },
   "notes": [
-    "local: council majority, Highway Patrol recommendation and housing director items from listing text or headlines only",
-    "state: prison nurse item from search headlines only; driver's license and UTC grant items from listing text (Times Free Press paywalled)",
-    "federal: Senate vote, stock ban and Supreme Court items from listing text; Supreme Court item PBS only",
-    "international: Knesset vote from search headlines only; Riyadh item PBS only; Ebola and Ukraine items UN News only",
+    "local: school shooting and Mud Island items from headlines only",
+    "state: hemp ban and appeals court items from listing text or headlines only",
+    "federal: shutdown, unemployment sites and war powers items from listing text or headlines only; war powers The Hill only",
+    "international: Zelenskyy item PBS only; South Sudan item UN News only",
     "feed: Axios status error",
-    "scripture: comfort theme; deaths and violence in lead stories, Middle East item"
+    "scripture: prayer theme; deaths and violence in lead stories"
   ]
 }
