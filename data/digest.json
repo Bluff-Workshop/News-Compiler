@@ -1,170 +1,162 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T05:33:49-06:00",
+  "generatedAt": "2026-12-12T05:34:17-06:00",
   "sections": {
     "local": {
-      "headline": "One dead after shooting near a Southeast Memphis elementary school",
+      "headline": "Two dead after shooting at a North Memphis gas station",
       "body": [
-        "A shooting near an elementary school in Southeast Memphis left one person dead and two in critical condition, according to an Action News 5 headline citing Memphis police.",
-        "Three members of a Memphis-based gang have been sentenced in federal court on charges that include racketeering conspiracy, robbery and drug crimes, FOX13 Memphis reported, citing the Justice Department.",
-        "Joshua Gunn, the new president of the Greater Memphis Chamber, spoke at the Chamber's annual Chairman's luncheon, Action News 5 reported. He said his goals include building up the whole Memphis community, not only businesses.",
-        "Concerts are returning to Mud Island Amphitheater after about a decade without them, according to a FOX13 Memphis headline."
+        "Five people were shot Friday evening at a gas station at Chelsea and Bellevue in North Memphis, and two of them died, according to Action News 5 and FOX13 Memphis, both citing Memphis police.",
+        "A 17-year-old has been charged with murder in Thursday's deadly shooting near a Southeast Memphis elementary school, Memphis police said Friday, FOX13 Memphis reported.",
+        "An apartment fire in Cordova cost 21 families nearly all their belongings, according to a FOX13 Memphis headline.",
+        "Downtown Memphis trolleys will not return in 2026, according to an Action News 5 headline."
       ],
       "sources": [
         {
-          "title": "Shooting near Southeast Memphis school",
+          "title": "Five people shot in North Memphis",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/10/mpd-1-dead-2-critical-after-shooting-near-southeast-memphis-elementary-school/"
+          "url": "https://www.actionnews5.com/2026/12/12/two-dead-two-critical-one-injured-after-north-memphis-mass-shooting/"
         },
         {
-          "title": "Federal sentences in racketeering case",
+          "title": "Police account of North Memphis shooting",
           "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/three-memphis-gang-members-sentenced-in-rico-case-doj-says/article_65704b2d-fa90-4282-97af-77063725acef.html"
+          "url": "https://www.fox13memphis.com/news/2-dead-3-injured-after-mass-shooting-in-north-memphis-mpd-says/article_85cf2207-73b0-4fd1-9d63-ed3f42c1d714.html"
         },
         {
-          "title": "New Chamber president lays out goals",
+          "title": "Murder charge in shooting near school",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/teenage-boy-arrested-charged-with-murder-in-deadly-shooting-near-elementary-school/article_3862d079-a60e-4d03-966f-fec059721d56.html"
+        },
+        {
+          "title": "Cordova apartment fire",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/21-cordova-families-lose-nearly-everything-in-massive-apartment-fire-weeks-before-christmas/article_725d4d27-8654-4d4d-942c-8974174e4b5b.html"
+        },
+        {
+          "title": "Downtown trolley timeline",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/11/new-greater-memphis-chamber-president-discusses-priorities-industries/"
-        },
-        {
-          "title": "Concerts returning to Mud Island",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/mud-island-amphitheater-comeback-concerts-returning-after-decade-of-silence/article_10482476-38e6-4480-be44-d4a143c54d5f.html"
+          "url": "https://www.actionnews5.com/2026/12/11/downtown-trolleys-will-not-return-2026/"
         }
       ],
-      "updatedAt": "2026-12-11T05:33:49-06:00"
+      "updatedAt": "2026-12-12T05:34:17-06:00"
     },
     "state": {
-      "headline": "Investigators look into killing of a nurse at a Tennessee prison",
+      "headline": "Judge orders prior license rules restored for noncitizens, advocacy group says",
       "body": [
-        "The Tennessee Bureau of Investigation and the Department of Correction are investigating the killing of a nurse by an inmate Wednesday at South Central Correctional Facility in Clifton, CBS News reported. CoreCivic, which operates the prison, said the nurse died after being assaulted.",
-        "A federal ban on intoxicating hemp products is set to take effect Friday unless Congress acts, Tennessee Lookout reported. A WSMV headline said Tennessee businesses plan to keep selling THC products after the ban.",
-        "The 6th Circuit Court of Appeals set aside its earlier decision blocking part of a Tennessee law that makes it a crime to help minors get abortions out of state, Tennessee Lookout reported. The full court plans to rehear the case.",
-        "State Sen. Page Walley, a Bolivar Republican, said he is sponsoring a bill that would let some counties reject annexations of land that does not border the annexing town, according to Tennessee Lookout."
+        "A judge on Friday granted a temporary injunction requiring Tennessee to restore its previous rules for issuing driver's licenses to non-U.S. citizens living in the state, according to the Tennessee Immigrant and Refugee Rights Coalition, WSMV reported. The coalition sued the Department of Safety and Homeland Security in October.",
+        "Wayne County leaders are calling on the Department of Correction to shut down South Central Correctional Facility immediately after an inmate killed a prison nurse there this week, WSMV reported. The leaders said eight people have been killed at the CoreCivic-run prison in the past two years.",
+        "Nashville's mayor announced a Vision Zero task force on road safety after 106 deaths on city roads this year, according to a WSMV headline."
       ],
       "sources": [
         {
-          "title": "Nurse killed at Clifton prison",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
-        },
-        {
-          "title": "Federal hemp ban set for Friday",
-          "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/09/repub/what-to-know-about-a-looming-federal-ban-on-hemp-products/"
-        },
-        {
-          "title": "Tennessee sellers and the hemp ban",
+          "title": "Ruling on noncitizen driver's licenses",
           "outlet": "WSMV",
-          "url": "https://www.wsmv.com/video/2026/12/11/tn-businesses-plan-keep-selling-intoxicating-thc-products-after-federal-hemp-ban/"
+          "url": "https://www.wsmv.com/2026/12/12/tennessee-must-temporarily-restore-previous-rules-non-citizen-drivers-licenses-judge-rules/"
         },
         {
-          "title": "Appeals court order on abortion-related law",
-          "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/10/appeals-court-vacates-decision-to-halt-tn-law-making-it-a-crime-to-aid-minors-seeking-abortions/"
+          "title": "Wayne County leaders on South Central prison",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/2026/12/12/wayne-county-leaders-call-immediate-closure-south-central-correctional-facility-what-would-it-take/"
         },
         {
-          "title": "Bill on county say over annexations",
-          "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/10/west-tennessee-senator-proposes-bill-to-give-some-counties-power-to-reject-spot-annexations/"
+          "title": "Nashville road safety task force",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/2026/12/11/nashville-mayor-announces-vision-zero-task-force-after-106-deaths-city-roads-this-year/"
         }
       ],
-      "updatedAt": "2026-12-11T05:33:49-06:00"
+      "updatedAt": "2026-12-12T05:34:17-06:00"
     },
     "federal": {
-      "headline": "Congress faces Friday shutdown deadline; annual inflation at 3.7%",
+      "headline": "Senate passes funding bill hours before shutdown deadline",
       "body": [
-        "Congress has until Friday to pass a funding bill and avoid a government shutdown, PBS NewsHour reported. An NPR headline Friday said the Senate will vote on a funding bill.",
-        "Consumer prices in November were up 3.7% from a year earlier, down from about 4% in October, the Labor Department said, according to PBS NewsHour. Gas prices fell 8.6% for the month.",
-        "Unemployment websites in more than a dozen states had outages Thursday, and authorities suspect an AI-powered cyberattack, CBS News reported.",
-        "The House voted 213-208 on Thursday to pass a war powers resolution to limit President Donald Trump's military actions against Iran, The Hill reported. It was the fourth time the House passed such a measure."
+        "The Senate voted 82-14 late Friday to pass a stopgap bill that funds the government through March 19, sending it to President Donald Trump for his signature ahead of a midnight deadline, CBS News and ABC News reported.",
+        "A 19-year-old gunman killed one person and wounded another Friday at the Islamic Dawah Center in Milwaukee before an armed person shot and killed him, ABC News reported. The city's police chief said it is believed to be a targeted attack on the Muslim community.",
+        "A federal appeals court ruled Friday that the Pentagon cannot punish Sen. Mark Kelly, an Arizona Democrat, over a video telling troops they could refuse illegal orders, Tennessee Lookout reported.",
+        "The House passed a farm bill 376-43 on Friday that delays added state costs for federal food assistance and allows year-round sales of fuel with 15% ethanol, according to Tennessee Lookout."
       ],
       "sources": [
         {
-          "title": "Funding deadline in Congress",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms"
-        },
-        {
-          "title": "Senate vote on funding bill",
-          "outlet": "NPR",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
-        },
-        {
-          "title": "November consumer price report",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
-        },
-        {
-          "title": "Outages at state unemployment sites",
+          "title": "Senate passes funding bill",
           "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/video/unemployment-sites-face-outages-in-more-than-a-dozen-states-in-feared-ai-cyberattack/"
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
         },
         {
-          "title": "House vote on Iran war powers",
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
+          "title": "Stopgap bill heads to the president",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+        },
+        {
+          "title": "Shooting at Milwaukee Islamic center",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+        },
+        {
+          "title": "Appeals court ruling on Sen. Kelly",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/11/repub/pentagon-cant-discipline-us-sen-mark-kelly-over-illegal-orders-video-appeals-court-rules/"
+        },
+        {
+          "title": "House passes farm bill",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/11/repub/farm-bill-with-delay-of-more-state-costs-for-food-assistance-glides-through-us-house/"
         }
       ],
-      "updatedAt": "2026-12-11T05:33:49-06:00"
+      "updatedAt": "2026-12-12T05:34:17-06:00"
     },
     "international": {
-      "headline": "Eisenkot becomes Israel's prime minister, replacing Netanyahu",
+      "headline": "Trump says Putin agreed to holiday ceasefires in Ukraine",
       "body": [
-        "Gadi Eisenkot is Israel's new prime minister after the Knesset voted 58-50 on Thursday to approve his government, replacing Benjamin Netanyahu, ABC News reported. PBS NewsHour said weeks of coalition talks followed an October election with no clear winner.",
-        "Ukrainian President Volodymyr Zelenskyy said Thursday that Russia is building up forces in Kaliningrad, between Poland and Lithuania, and preparing more operations to destabilize Europe, PBS NewsHour reported. The outlet said the statements could not be independently verified.",
-        "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year's lean season, three UN agencies said, according to UN News."
+        "President Donald Trump said Russian President Vladimir Putin has agreed to holiday ceasefires in Ukraine, according to NBC News and Kyiv Independent headlines.",
+        "A car explosion in Kyiv killed four people, including a Ukrainian general, and prosecutors are calling it a terror attack, CBS News reported. PBS NewsHour also reported the explosion.",
+        "An Ebola outbreak in the Democratic Republic of the Congo has passed 13,000 confirmed cases, with 13,037 cases and 6,495 deaths recorded since May, according to UN News. A UN coordinator said fighting is hampering the response."
       ],
       "sources": [
         {
-          "title": "Knesset approves new government",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+          "title": "Trump on holiday ceasefires",
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"
         },
         {
-          "title": "Change of leadership in Israel",
+          "title": "Ceasefire announcement",
+          "outlet": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+        },
+        {
+          "title": "Deadly car explosion in Kyiv",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/"
+        },
+        {
+          "title": "Kyiv car bombing and bus attack",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
+          "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
         },
         {
-          "title": "Zelenskyy on Russian forces in Kaliningrad",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania"
-        },
-        {
-          "title": "Hunger projections for South Sudan",
+          "title": "Ebola response in eastern Congo",
           "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168980"
+          "url": "https://news.un.org/en/story/2026/12/1168991"
         }
       ],
-      "updatedAt": "2026-12-11T05:33:49-06:00"
+      "updatedAt": "2026-12-12T05:34:17-06:00"
     },
     "market": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "body": [
-        "These are the most recent closes, from Thursday, December 10. The S&P 500 fell 2.91%. The Dow fell 3.13%. The Nasdaq fell 3.03%. Investors weighed new inflation data and the outlook for interest rates, according to CBS News.",
-        "The 10-year Treasury yield fell 1 basis point to 4.93%. Oil fell 0.12%. Gold fell 1.47%. The US Dollar Index rose 0.97%."
+        "Markets were closed Saturday; these are Friday's closes from December 11. The S&P 500 rose 0.28%. The Dow fell 0.31%. The Nasdaq rose 1.09%.",
+        "The 10-year Treasury yield fell 5 basis points to 4.88%. Oil fell 5.75%. Gold fell 0.06%. The US Dollar Index fell 0.15%."
       ],
-      "sources": [
-        {
-          "title": "Thursday's stock market report",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
-        }
-      ],
-      "updatedAt": "2026-12-11T05:33:49-06:00"
+      "updatedAt": "2026-12-12T05:34:17-06:00"
     }
   },
   "scripture": {
-    "reference": "Psalm 130:1-2",
-    "theme": "prayer"
+    "reference": "Numbers 6:24-26",
+    "theme": "peace"
   },
   "notes": [
-    "local: school shooting and Mud Island items from headlines only",
-    "state: hemp ban and appeals court items from listing text or headlines only",
-    "federal: shutdown, unemployment sites and war powers items from listing text or headlines only; war powers The Hill only",
-    "international: Zelenskyy item PBS only; South Sudan item UN News only",
+    "local: Cordova fire and trolley items from headlines only",
+    "state: Vision Zero item headline only; license ruling as described by the coalition that sued (WSMV only)",
+    "federal: Kelly ruling and farm bill single-source (Tennessee Lookout, listing text)",
+    "international: ceasefire from search headlines only; Kyiv explosion from listing and search headline; Ebola UN News only",
     "feed: Axios status error",
-    "scripture: prayer theme; deaths and violence in lead stories"
+    "scripture: peace theme; deaths and violence in lead stories"
   ]
 }
